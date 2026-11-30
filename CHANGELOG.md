@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.1](https://github.com/a2aproject/a2a-python/compare/v1.4.0...v1.4.1) (2026-11-30)
+
+
+### Features
+
+* **server:** check required extensions on every method ([#1518](https://github.com/a2aproject/a2a-python/issues/1518)) ([e7d46cd](https://github.com/a2aproject/a2a-python/commit/e7d46cdf5d4cb20e2afac9a73a345172cc654220))
+
+
+### Bug Fixes
+
+* **compat:** map v0.3 JSON-RPC error bodies sent with a non-2xx status ([#1519](https://github.com/a2aproject/a2a-python/issues/1519)) ([84f65ee](https://github.com/a2aproject/a2a-python/commit/84f65ee712c9c73728f10ce14980e1178caff20e))
+
 ## [1.4.0](https://github.com/a2aproject/a2a-python/compare/v1.3.1...v1.4.0) (2026-11-30)
 
 
